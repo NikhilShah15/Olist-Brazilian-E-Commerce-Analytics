@@ -464,7 +464,7 @@ The monthly sales trend allows users to observe the increase in sales over time,
 
 **Business use:** Management can use this page to quickly assess overall business performance and identify the categories, states, and periods contributing most to sales before moving into more detailed analysis.
 
-![Olist E-Commerce Executive Overview](https://raw.githubusercontent.com/NikhilShah15/nikhil-portfolio/main/assets/projects/olist/Visuals/page-1.png)
+![Olist E-Commerce Executive Overview](https://raw.githubusercontent.com/NikhilShah15/Olist-Brazilian-E-Commerce-Analytics/main/Visuals/page-1.png)
 
 **Figure 1. Olist E-Commerce Executive Overview — Power BI Dashboard**
 
@@ -482,7 +482,7 @@ For example, **Bed Bath & Table sold 11,115 items and generated approximately �
 
 **Business use:** Category managers can use the page to identify whether a category requires a **volume-focused or value-focused approach**, supporting more targeted inventory and promotional decisions.
 
-![Olist Product & Sales Analysis](https://raw.githubusercontent.com/NikhilShah15/nikhil-portfolio/main/assets/projects/olist/Visuals/page-2.png)
+![Olist Product & Sales Analysis](https://raw.githubusercontent.com/NikhilShah15/Olist-Brazilian-E-Commerce-Analytics/main/Visuals/page-2.png)
 
 **Figure 2. Olist Product & Sales Analysis — Power BI Dashboard**
 
@@ -496,7 +496,7 @@ The page also shows order distribution by **day of the week and customer state**
 
 **Business use:** Management can monitor whether order activity is being generated primarily by new or returning customers and identify states or periods where customer-order activity requires further investigation.
 
-![Olist Customer & Order Analysis](https://raw.githubusercontent.com/NikhilShah15/nikhil-portfolio/main/assets/projects/olist/Visuals/page-3.png)
+![Olist Customer & Order Analysis](https://raw.githubusercontent.com/NikhilShah15/Olist-Brazilian-E-Commerce-Analytics/main/Visuals/page-3.png)
 
 **Figure 3. Olist Customer & Order Analysis — Power BI Dashboard**
 
@@ -512,7 +512,7 @@ The delivery-time distribution provides additional context by showing how many a
 
 **Business use:** Operations teams can use this page to identify longer delivery segments and investigate the states or operational areas where delivery performance may require attention.
 
-![Olist Delivery & Customer Experience](https://raw.githubusercontent.com/NikhilShah15/nikhil-portfolio/main/assets/projects/olist/Visuals/page-4.png)
+![Olist Delivery & Customer Experience](https://raw.githubusercontent.com/NikhilShah15/Olist-Brazilian-E-Commerce-Analytics/main/Visuals/page-4.png)
 
 **Figure 4. Olist Delivery & Customer Experience — Power BI Dashboard**
 
@@ -533,7 +533,7 @@ The multiple-payment view also allows management to observe changes in the numbe
 
 **Business use:** The page can support monitoring of payment behavior and help identify payment patterns that may require further investigation.
 
-![Olist Payment & Revenue Analysis](https://raw.githubusercontent.com/NikhilShah15/nikhil-portfolio/main/assets/projects/olist/Visuals/page-5.png)
+![Olist Payment & Revenue Analysis](https://raw.githubusercontent.com/NikhilShah15/Olist-Brazilian-E-Commerce-Analytics/main/Visuals/page-5.png)
 
 **Figure 5. Olist Payment & Revenue Analysis — Power BI Dashboard**
 
