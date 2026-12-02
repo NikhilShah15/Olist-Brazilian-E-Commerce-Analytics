@@ -1,1 +1,0 @@
-Start the Olist project asset import workflow.
