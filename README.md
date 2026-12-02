@@ -587,3 +587,8 @@ Based on these findings, the key areas requiring continued business attention ar
 The accompanying Power BI dashboard provides an interactive view of these measures, allowing users to monitor performance across products, states, customers, delivery periods, and payment behavior. The dashboard can therefore be used alongside this report to review current patterns, investigate areas requiring attention, and support operational decision-making based on the analyzed measures.
 
 Overall, the findings provide a data-backed basis for maintaining strong-performing areas, identifying operational risks, and directing further investigation toward areas with measurable differences in performance.
+
+
+## Power BI Export Files
+
+The `PowerBI/` directory contains the six prepared CSV exports used by the Power BI reporting workflow.
