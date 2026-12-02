@@ -1,0 +1,34 @@
+name: Import remaining Olist project files
+
+on:
+  push:
+    paths:
+      - ".github/trigger-olist-import.txt"
+
+permissions:
+  contents: write
+
+jobs:
+  import-files:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Copy original Olist Power BI data exports and visuals
+        run: |
+          set -e
+          mkdir -p PowerBI Visuals
+          base="https://raw.githubusercontent.com/NikhilShah15/nikhil-portfolio/main/assets/projects/olist"
+          for file in Customers_PowerBI.csv Delivery_Reviews_PowerBI.csv Order_Items_PowerBI.csv Orders_PowerBI.csv Payment_Summary_PowerBI.csv Payments_PowerBI.csv; do
+            curl --fail --location --retry 3 "$base/PowerBI/$file" --output "PowerBI/$file"
+            test -s "PowerBI/$file"
+          done
+          for file in page-1.png page-2.png page-3.png page-4.png page-5.png; do
+            curl --fail --location --retry 3 "$base/Visuals/$file" --output "Visuals/$file"
+            test -s "Visuals/$file"
+          done
+          rm -f .github/trigger-olist-import.txt .github/workflows/import-olist-files.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Add remaining Olist Power BI exports and visuals"
+          git push
