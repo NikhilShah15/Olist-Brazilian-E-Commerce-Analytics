@@ -1,0 +1,42 @@
+name: Import Olist Power BI exports
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - README.md
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  import-powerbi-exports:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Download original Power BI exports
+        run: |
+          set -euo pipefail
+          mkdir -p PowerBI
+          base="https://raw.githubusercontent.com/NikhilShah15/nikhil-portfolio/main/assets/projects/olist/PowerBI"
+          curl -fL "$base/Customers_PowerBI.csv" -o "PowerBI/Customers_PowerBI.csv"
+          curl -fL "$base/Delivery_Reviews_PowerBI.csv" -o "PowerBI/Delivery_Reviews_PowerBI.csv"
+          curl -fL "$base/Order_Items_PowerBI.csv" -o "PowerBI/Order_Items_PowerBI.csv"
+          curl -fL "$base/Orders_PowerBI.csv" -o "PowerBI/Orders_PowerBI.csv"
+          curl -fL "$base/Payment_Summary_PowerBI.csv" -o "PowerBI/Payment_Summary_PowerBI.csv"
+          curl -fL "$base/Payments_PowerBI.csv" -o "PowerBI/Payments_PowerBI.csv"
+
+      - name: Commit imported datasets
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add PowerBI/*.csv
+          if git diff --cached --quiet; then
+            echo "Power BI exports are already up to date."
+          else
+            git commit -m "Import complete Olist Power BI datasets"
+            git push
+          fi
